@@ -1,0 +1,13 @@
+# File konfigurasi sensitif & token API
+config/fonnte_config.php
+.env
+
+# Log pengujian WhatsApp lokal
+logs/
+*.log
+
+# File sistem & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
